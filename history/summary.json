@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/regio.digital.ico",
     "slug": "regio-digital",
     "status": "up",
-    "uptime": "93.52%",
+    "uptime": "93.53%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 780,
-    "timeDay": 862,
-    "timeWeek": 802,
-    "timeMonth": 797,
-    "timeYear": 775,
+    "time": 781,
+    "timeDay": 1176,
+    "timeWeek": 869,
+    "timeMonth": 801,
+    "timeYear": 776,
     "dailyMinutesDown": {
       "2025-12-03": 52
     }
